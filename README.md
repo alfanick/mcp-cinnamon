@@ -132,3 +132,9 @@ xvfb-run -a env MCP_CINNAMON_X11_TEST=1 uv run --frozen pytest -q tests/test_x11
 ```
 
 [MIT license](LICENSE)
+
+## Releases
+
+The [deployment guide](DEPLOY.md) covers GitHub Actions releases, signature
+verification, optional six-hour updates and rollback. Pull requests and tags
+run the locked test suite, type checks, dependency audit, secret scan and CodeQL.
